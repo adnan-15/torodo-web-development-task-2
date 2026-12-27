@@ -22,7 +22,7 @@ function format(total) {
   var m = total % 60;
 
   return String(h).padStart(2, '0') + ':' +
-         String(m).padStart(2, '0');
+    String(m).padStart(2, '0');
 }
 
 function nextAfter(list, nowMinutes) {
@@ -38,8 +38,33 @@ function show(id, total) {
 
 function update() {
   var now = new Date();
-  var day = now.getDay(); // 0 = Sunday
-  var nowMinutes = now.getHours() * 60 + now.getMinutes();
+
+  var parts = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Kolkata',
+    weekday: 'short',
+    hour: '2-digit',
+    minute: '2-digit',
+    hourCycle: 'h23'
+  }).formatToParts(now);
+
+  var values = {};
+
+  parts.forEach(function (part) {
+    values[part.type] = part.value;
+  });
+
+  var dayMap = {
+    Sun: 0,
+    Mon: 1,
+    Tue: 2,
+    Wed: 3,
+    Thu: 4,
+    Fri: 5,
+    Sat: 6
+  };
+
+  var day = dayMap[values.weekday];
+  var nowMinutes = Number(values.hour) * 60 + Number(values.minute);
 
   var r1 = day === 0 ? TIMES.r1.sun : TIMES.r1.monSat;
   var r2 = day === 0 ? TIMES.r2.sun : TIMES.r2.monSat;
