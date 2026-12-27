@@ -22,7 +22,7 @@ For `Fixed`, link the commit (open the commit on GitHub and copy its address). F
 | WEB-112 | | | | | |
 | WEB-113 | | | | | |
 | WEB-114 | Duplicate of WEB-101 | No separate sideways scrolling issue was found on the Home page. | N/A |Tested Home page at 360px viewport width; no sideways scrolling observed. | |
-| WEB-115 | | | | | |
+| WEB-115 | Won't fix | Internet Explorer 11 is retired and unavailable for standalone testing. | | Running iexplore opened Microsoft Edge instead of Internet Explorer 11. | |
 | WEB-116 | | | | | |
 
 ## Notes
