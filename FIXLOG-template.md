@@ -21,7 +21,7 @@ For `Fixed`, link the commit (open the commit on GitHub and copy its address). F
 | WEB-111 | | | | | |
 | WEB-112 | | | | | |
 | WEB-113 | | | | | |
-| WEB-114 | | | | | |
+| WEB-114 | Duplicate of WEB-101 | No separate sideways scrolling issue was found on the Home page. | N/A |Tested Home page at 360px viewport width; no sideways scrolling observed. | |
 | WEB-115 | | | | | |
 | WEB-116 | | | | | |
 
